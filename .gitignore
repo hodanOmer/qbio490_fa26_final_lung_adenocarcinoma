@@ -1,0 +1,6 @@
+cache/
+GDCdata/
+*.rds
+.Rhistory
+.RData
+.Rproj.user/

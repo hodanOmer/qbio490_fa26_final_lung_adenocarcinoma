@@ -1,0 +1,20 @@
+TCGA-LUAD multi-omics analysis
+
+Matched cohort: 442
+N0: 297
+N+: 145
+
+RNA genes modeled: 21691
+RNA q < 0.05: 3384
+RNA q < 0.05 and |log2FC| >= 1: 40
+
+Methylation promoters: 11591
+Methylation q < 0.05: 0
+
+Genes in integrated analysis: 10155
+Inverse joint candidates: 0
+
+Significant negative methylation-RNA correlations: 4505
+Significant positive methylation-RNA correlations: 1252
+
+Matched patients with MAF data: 435
